@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="آزاده میرنظامی، توسعه‌دهنده ارشد فرانت‌اند؛ معرفی و مسیر حرفه‌ای."
+    />
+    <title>آزاده میرنظامی | معرفی و مسیر حرفه‌ای</title>
+    <style>
+      @font-face {
+        font-family: TaraYekan;
+        src: url("assets/TaraYekan-Regular.woff") format("woff");
+        font-weight: 400;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: TaraYekan;
+        src: url("assets/TaraYekan-Medium.woff") format("woff");
+        font-weight: 500;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: TaraYekan;
+        src: url("assets/TaraYekan-Bold.woff") format("woff");
+        font-weight: 700;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: TaraYekanFaNum;
+        src: url("assets/TaraYekanFaNum-Regular.woff") format("woff");
+        font-weight: 400;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      :root {
+        --text: #262137;
+        --muted: #746d83;
+        --accent: #6034b5;
+        --card: #ffffff;
+        --line: #efeff1;
+        --soft: #ede7f8;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html,
+      body {
+        min-height: 100%;
+      }
+
+      body {
+        font-family: TaraYekan, Tahoma, sans-serif;
+        font-size: 20px;
+        line-height: 1.9;
+        color: var(--text);
+        background-color: #5b3b86;
+        background-image:
+          radial-gradient(ellipse at 100% 0%, rgba(167, 139, 250, 0.22) 0%, transparent 52%),
+          radial-gradient(ellipse at 0% 100%, rgba(192, 132, 252, 0.13) 0%, transparent 55%),
+          linear-gradient(135deg, #90035b 0%, #0c0a47 50%, #081243 100%);
+        background-attachment: fixed;
+      }
+
+      img {
+        max-width: 100%;
+        height: auto;
+      }
+
+      header {
+        height: 78px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 5vw;
+        background: #1f1f5e;
+        position: relative;
+        z-index: 2;
+        box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 70px;
+        height: 60px;
+        background: #fff;
+        border-radius: 12px;
+        overflow: hidden;
+        flex-shrink: 0;
+      }
+
+      .brand img {
+        width: 52px;
+        height: 46px;
+        object-fit: contain;
+      }
+
+      .top-actions button {
+        font: inherit;
+        font-weight: 500;
+        font-size: 13px;
+        cursor: pointer;
+        color: #262137;
+        background: #fff;
+        border: 1px solid #ded8e9;
+        border-radius: 12px;
+        padding: 8px 16px;
+      }
+
+      .top-actions button:hover,
+      .top-actions button:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 3px;
+      }
+
+      main {
+        max-width: 1500px;
+        margin: 0 auto;
+      }
+
+      .slide {
+        padding: 24px 4.5vw 40px;
+      }
+
+      .slide-label {
+        font-size: 14px;
+        line-height: 1.7;
+        color: rgba(255, 255, 255, 0.75);
+        margin-bottom: 8px;
+      }
+
+      .intro-career-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 24px;
+        align-items: start;
+      }
+
+      .about-column {
+        grid-column: span 2;
+      }
+
+      .history-column {
+        grid-column: span 1;
+      }
+
+      .card {
+        background: var(--card);
+        border-radius: 16px;
+        box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+      }
+
+      .about-card {
+        padding: 20px 22px;
+      }
+
+      .about-profile-heading {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 18px;
+      }
+
+      .about-profile-heading h2,
+      .history-label,
+      .education-card h2 {
+        font-size: 21px;
+        font-weight: 600;
+        line-height: 1.6;
+        color: #000;
+      }
+
+      .about-portrait {
+        display: block;
+        width: 80px;
+        height: 80px;
+        flex: 0 0 80px;
+        border-radius: 50%;
+        object-fit: cover;
+        object-position: center;
+        filter: grayscale(100%);
+      }
+
+      .about-text {
+        border: 1px solid #efeff1;
+        border-radius: 12px;
+        padding: 18px 20px;
+        margin-top: 12px;
+      }
+
+      .about-text p {
+        font-size: 20px;
+        line-height: 1.9;
+        color: var(--muted);
+      }
+
+      .about-text p:first-of-type {
+        font-size: 22px;
+        color: var(--text);
+        font-weight: 500;
+      }
+
+      .about-text p + p {
+        margin-top: 12px;
+      }
+
+      .education-card {
+        margin-top: 12px;
+        padding: 12px 20px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 4px 18px;
+        border: 1px solid #efeff1;
+      }
+
+      .education-card h2 {
+        grid-column: 1 / -1;
+        margin: 0;
+      }
+
+      .education-item {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        min-width: 0;
+      }
+
+      .university-logo {
+        display: block;
+        width: 72px;
+        height: 54px;
+        object-fit: contain;
+        flex-shrink: 0;
+        background: #fff;
+        border-radius: 7px;
+        padding: 3px;
+      }
+
+      .university-link {
+        display: block;
+        flex-shrink: 0;
+        border-radius: 7px;
+      }
+
+      .university-link:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 3px;
+      }
+
+      .education-item p {
+        margin: 0;
+        font-size: 15px;
+        line-height: 1.8;
+        color: var(--muted);
+      }
+
+      .education-item strong {
+        color: var(--text);
+        font-weight: 700;
+      }
+
+      .history-box {
+        padding: 16px 18px;
+        border: 1px solid #efeff1;
+      }
+
+      .history-label {
+        margin: 0 0 8px;
+      }
+
+      .career-timeline {
+        list-style: none;
+        padding: 0 18px 0 0;
+        margin: 0;
+      }
+
+      .career-stop {
+        position: relative;
+        margin: 0 20px 10px 0;
+        padding: 12px 14px;
+        min-width: 0;
+        border: 1px solid #efeff1;
+        border-radius: 12px;
+        background: #fff;
+      }
+
+      .career-stop:last-child {
+        margin-bottom: 0;
+      }
+
+      .career-stop::before {
+        content: "";
+        position: absolute;
+        right: -20px;
+        top: 0;
+        bottom: -12px;
+        width: 1px;
+        background: #eeeef1;
+      }
+
+      .career-stop:first-child::before {
+        top: 27.5px;
+      }
+
+      .career-stop:last-child::before {
+        top: 0;
+        bottom: auto;
+        height: 27.5px;
+      }
+
+      .career-dot {
+        position: absolute;
+        right: -24px;
+        top: 23px;
+        width: 9px;
+        height: 9px;
+        border-radius: 50%;
+        background: #fff;
+        border: 2px solid #6034b5;
+        z-index: 1;
+      }
+
+      .career-current .career-dot {
+        background: #6034b5;
+        animation: career-bounce 1s infinite;
+      }
+
+      .company-heading {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        min-height: 32px;
+      }
+
+      .company-logo {
+        width: 32px;
+        height: 32px;
+        flex: 0 0 32px;
+        object-fit: contain;
+        display: block;
+        background: #fff;
+        border-radius: 8px;
+      }
+
+      .company-heading h3 {
+        margin: 0;
+        font-size: 16px;
+        line-height: 1.5;
+        font-weight: 700;
+        color: #262137;
+      }
+
+      .career-current h3,
+      .career-current h3 a {
+        color: #6034b5;
+      }
+
+      .career-company-link {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .career-company-link:hover {
+        text-decoration: underline;
+      }
+
+      .career-company-link:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 3px;
+        border-radius: 3px;
+      }
+
+      .career-stop time {
+        display: block;
+        margin: 2px 40px 0 0;
+        color: #746d83;
+        font-family: TaraYekanFaNum, TaraYekan, Tahoma, sans-serif;
+        font-size: 13px;
+        line-height: 1.8;
+        font-variant-numeric: tabular-nums;
+      }
+
+      .career-role {
+        display: block;
+        margin: 4px 40px 0 0;
+        font-size: 13px;
+        line-height: 1.7;
+        text-align: right;
+        color: #6034b5;
+        font-weight: 500;
+        overflow-wrap: anywhere;
+      }
+
+      @keyframes career-bounce {
+        0%,
+        100% {
+          transform: translateY(-4px);
+          animation-timing-function: cubic-bezier(0.8, 0, 1, 1);
+        }
+        50% {
+          transform: translateY(0);
+          animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
+        }
+      }
+
+      @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+        .about-card,
+        .education-card,
+        .history-box,
+        .about-text {
+          transition: transform 450ms ease-in-out, box-shadow 450ms ease-in-out;
+        }
+
+        .about-card:hover,
+        .education-card:hover,
+        .history-box:hover {
+          transform: scale(1.015);
+          box-shadow: 0 6px 22px rgba(51, 25, 92, 0.2);
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .career-current .career-dot {
+          animation: none;
+        }
+      }
+
+      @media (max-width: 950px) {
+        .intro-career-grid {
+          grid-template-columns: 1fr;
+          gap: 22px;
+        }
+
+        .about-column,
+        .history-column {
+          grid-column: 1 / -1;
+        }
+
+        .slide {
+          padding: 24px;
+        }
+      }
+
+      @media (max-width: 600px) {
+        header {
+          height: auto;
+          padding: 10px 16px;
+        }
+
+        .about-portrait {
+          width: 64px;
+          height: 64px;
+          flex-basis: 64px;
+        }
+
+        .about-text {
+          padding: 14px;
+        }
+
+        .about-text p,
+        .about-text p:first-of-type {
+          font-size: 16px;
+        }
+
+        .education-card {
+          grid-template-columns: 1fr;
+        }
+
+        .university-logo {
+          width: 58px;
+          height: 46px;
+        }
+
+        .career-stop time,
+        .career-role {
+          margin-right: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="brand" aria-label="تارا">
+        <img src="assets/tara-mark.png" alt="لوگوی تارا" width="52" height="46" />
+      </div>
+      <div class="top-actions">
+        <button id="fullscreen" type="button">تمام‌صفحه</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="slide" aria-label="معرفی و مسیر حرفه‌ای">
+        <p class="slide-label">۰۱ / معرفی و مسیر حرفه‌ای</p>
+
+        <div class="intro-career-grid">
+          <div class="about-column">
+            <article class="card about-card">
+              <div class="about-profile-heading">
+                <h2>درباره من</h2>
+                <img
+                  class="about-portrait"
+                  src="assets/portrait.jpg"
+                  alt="عکس آزاده میرنظامی"
+                  width="80"
+                  height="80"
+                />
+              </div>
+              <div class="about-text">
+                <p>
+                  من آزاده هستم، توسعه‌دهنده ارشد فرانت‌اند 💻 (Senior Front-End Developer) با بیش از ۱۰ سال تجربه، با تمرکز بر فین‌تک، پرداخت و خدمات مالی.
+                </p>
+                <p>
+                  به نوشتن کدهای ساختاریافته و باکیفیت علاقه‌مندم و همواره تلاش می‌کنم علاوه بر بهبود مستمر کیفیت کار خودم، در بهینه‌سازی فرآیندهای توسعه و بهبود شیوه‌های کاری تیم نیز نقش مؤثری داشته باشم.
+                </p>
+                <p>
+                  با انگیزه یادگیری مستمر، کنجکاوی فنی و تمایل به رشد حرفه‌ای، علاقه‌مندم در پروژه‌های چالش‌برانگیز و نوآورانه فعالیت کنم و در کنار تیم‌های متخصص و دارای روحیه همکاری، به توسعه محصولات باکیفیت و ارزش‌آفرین کمک کنم.
+                </p>
+                <p>
+                  در طول مسیر حرفه‌ای خود، هم در توسعه محصولات جدید از مراحل اولیه نقش داشته‌ام و هم روی سیستم‌های عملیاتی با تعداد کاربران بالا فعالیت کرده‌ام. این تجربیات به من کمک کرده تا در کنار پیاده‌سازی قابلیت‌های محصول، توجه ویژه‌ای به معماری نرم‌افزار، کیفیت کد، توسعه‌پذیری، عملکرد و نگهداری بلندمدت سیستم‌ها داشته باشم.
+                </p>
+              </div>
+            </article>
+
+            <section class="card education-card" aria-labelledby="edu-title">
+              <h2 id="edu-title">تحصیلات</h2>
+              <div class="education-item">
+                <img
+                  class="university-logo"
+                  src="assets/bu-ali.svg"
+                  alt="لوگوی دانشگاه بوعلی سینا"
+                  width="72"
+                  height="54"
+                />
+                <p>
+                  کارشناسی مهندسی نرم‌افزار<br />
+                  <strong>دانشگاه بوعلی سینا</strong>
+                </p>
+              </div>
+              <div class="education-item">
+                <a
+                  class="university-link"
+                  href="https://srb.iau.ir/fa"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="سایت رسمی دانشگاه علوم و تحقیقات"
+                >
+                  <img
+                    class="university-logo"
+                    src="assets/srb-logo.png"
+                    alt="لوگوی دانشگاه آزاد اسلامی واحد علوم و تحقیقات"
+                    width="72"
+                    height="54"
+                  />
+                </a>
+                <p>
+                  کارشناسی ارشد مهندسی نرم‌افزار<br />
+                  <strong>علوم و تحقیقات</strong>
+                </p>
+              </div>
+            </section>
+          </div>
+
+          <aside class="history-column">
+            <section class="card history-box" aria-labelledby="history-title">
+              <h2 class="history-label" id="history-title">سوابق کاری</h2>
+              <ol class="career-timeline">
+                <li class="career-stop career-current">
+                  <span class="career-dot" aria-hidden="true"></span>
+                  <div class="company-heading">
+                    <img class="company-logo" src="assets/tara-mark.png" alt="" width="32" height="32" />
+                    <h3>
+                      <a
+                        class="career-company-link"
+                        href="https://golrang.com/company/tara"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >توسعه تجارت و فناوری تارا</a
+                      >
+                    </h3>
+                  </div>
+                  <time>از <bdi dir="ltr">۲۰۲۶-۰۸-۱۱</bdi> تا کنون</time>
+                  <span class="career-role" dir="ltr">Senior Frontend Developer</span>
+                </li>
+                <li class="career-stop">
+                  <span class="career-dot" aria-hidden="true"></span>
+                  <div class="company-heading">
+                    <img class="company-logo" src="assets/mom.png" alt="" width="32" height="32" />
+                    <h3>MOM</h3>
+                  </div>
+                  <time><bdi dir="ltr">Jan ۲۰۲۶ تا Aug ۲۰۲۶</bdi></time>
+                  <span class="career-role" dir="ltr">Senior Frontend Developer</span>
+                </li>
+                <li class="career-stop">
+                  <span class="career-dot" aria-hidden="true"></span>
+                  <div class="company-heading">
+                    <img class="company-logo" src="assets/neozarin.png" alt="" width="32" height="32" />
+                    <h3>NeoZarin</h3>
+                  </div>
+                  <time><bdi dir="ltr">May ۲۰۲۴ تا Dec ۲۰۲۵</bdi></time>
+                  <span class="career-role" dir="ltr">Lead Frontend Developer</span>
+                </li>
+                <li class="career-stop">
+                  <span class="career-dot" aria-hidden="true"></span>
+                  <div class="company-heading">
+                    <img class="company-logo" src="assets/zarinpal.png" alt="" width="32" height="32" />
+                    <h3>زرین‌پال / <bdi dir="ltr">Zarinpal</bdi></h3>
+                  </div>
+                  <time><bdi dir="ltr">Apr ۲۰۱۹ تا May ۲۰۲۴</bdi></time>
+                  <span class="career-role" dir="ltr">Lead Frontend Developer</span>
+                </li>
+                <li class="career-stop">
+                  <span class="career-dot" aria-hidden="true"></span>
+                  <div class="company-heading">
+                    <img class="company-logo" src="assets/irantalent.png" alt="" width="32" height="32" />
+                    <h3>ایران‌تلنت / HireCamp</h3>
+                  </div>
+                  <time>اکتبر ۲۰۲۱ — نوامبر ۲۰۲۲</time>
+                  <span class="career-role" dir="ltr">Senior Frontend Developer</span>
+                </li>
+                <li class="career-stop">
+                  <span class="career-dot" aria-hidden="true"></span>
+                  <div class="company-heading">
+                    <img class="company-logo" src="assets/arzypto.png" alt="" width="32" height="32" />
+                    <h3>Arzypto</h3>
+                  </div>
+                  <time>مارس — ژوئن ۲۰۲۰</time>
+                  <span class="career-role" dir="ltr">Frontend Developer</span>
+                </li>
+                <li class="career-stop">
+                  <span class="career-dot" aria-hidden="true"></span>
+                  <div class="company-heading">
+                    <img class="company-logo" src="assets/mosbatesabz.png" alt="" width="32" height="32" />
+                    <h3>مثبت سبز</h3>
+                  </div>
+                  <time><bdi dir="ltr">Feb ۲۰۱۷ تا Jan ۲۰۱۸</bdi></time>
+                  <span class="career-role" dir="ltr">Frontend Developer</span>
+                </li>
+              </ol>
+            </section>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      document.getElementById("fullscreen").addEventListener("click", function () {
+        if (!document.fullscreenElement) {
+          document.documentElement.requestFullscreen();
+        } else {
+          document.exitFullscreen();
+        }
+      });
+    </script>
+  </body>
+</html>
