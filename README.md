@@ -16,6 +16,10 @@ Then visit [http://127.0.0.1:8080](http://127.0.0.1:8080).
 - Education
 - Work history
 
+## Live site
+
+[https://azadehmn.github.io](https://azadehmn.github.io)
+
 ## Repository
 
 [https://github.com/azadehmn/vibeCode](https://github.com/azadehmn/vibeCode)
