@@ -1,25 +1,21 @@
-# معرفی و مسیر حرفه‌ای
+# Azadeh Mirnezami
 
-صفحهٔ اول ارزیابی سه‌ماههٔ آزاده میرنظامی است: معرفی، تحصیلات و سوابق کاری.
+A short personal introduction: background, education, and career path.
 
-اسلایدهای بعدی این ارزیابی در این مخزن نیامده‌اند.
-
-مخزن: [https://github.com/azadehmn/vibeCode](https://github.com/azadehmn/vibeCode)
-
-## مشاهده
-
-فایل `index.html` را در مرورگر باز کنید، یا از ریشهٔ پروژه یک سرور ساده اجرا کنید:
+This repository contains a single static page. Open `index.html` in a browser, or serve the project locally:
 
 ```bash
 python3 -m http.server 8080
 ```
 
-سپس بروید به [http://127.0.0.1:8080](http://127.0.0.1:8080).
+Then visit [http://127.0.0.1:8080](http://127.0.0.1:8080).
 
-## محتوا
+## Contents
 
-- معرفی حرفه‌ای و عکس
-- تحصیلات
-- سوابق کاری از مثبت سبز تا تارا
+- Professional introduction
+- Education
+- Work history
 
-ظاهر صفحه از اسلاید اول فایل ارزیابی الگو گرفته شده است.
+## Repository
+
+[https://github.com/azadehmn/vibeCode](https://github.com/azadehmn/vibeCode)
